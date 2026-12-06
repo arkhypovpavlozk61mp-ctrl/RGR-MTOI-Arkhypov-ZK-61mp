@@ -1,0 +1,4 @@
+Сюди слід розпакувати базу Gait in Parkinson's Disease з PhysioNet:
+https://physionet.org/content/gaitpdb/1.0.0/
+
+Очікуваний шлях: data/gait-in-parkinsons-disease-1.0.0/*.txt

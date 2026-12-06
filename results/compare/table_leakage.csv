@@ -1,0 +1,8 @@
+model,subject,record,window
+1D CNN (16 сенсорів),0.758,,
+1D CNN (18 каналів),0.781,0.915,1.0
+1D CNN (2 канали: сумарні сили),0.729,,
+LogReg (gait),0.792,0.828,
+LogReg (gait+sensors),0.769,0.86,
+RandomForest (gait),0.78,0.844,
+RandomForest (gait+sensors),0.827,0.92,

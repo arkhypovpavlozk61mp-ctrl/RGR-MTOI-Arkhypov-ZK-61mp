@@ -1,0 +1,7 @@
+,,balanced_acc,balanced_acc,roc_auc,roc_auc
+split,,record,subject,record,subject
+features,model,,,,
+gait,LogReg,0.767,0.731,0.828,0.792
+gait,RandomForest,0.753,0.725,0.844,0.78
+gait+sensors,LogReg,0.785,0.684,0.86,0.769
+gait+sensors,RandomForest,0.823,0.733,0.92,0.827

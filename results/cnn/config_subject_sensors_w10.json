@@ -1,0 +1,12 @@
+{
+  "channels": "sensors",
+  "split": "subject",
+  "seeds": 3,
+  "win": 10.0,
+  "step": 2.5,
+  "epochs": 40,
+  "patience": 8,
+  "batch": 64,
+  "lr": 0.001,
+  "tag": null
+}
